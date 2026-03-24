@@ -1,0 +1,10 @@
+* Ideal Transformer test (coupled inductors)
+* 1:N turns ratio, L1=1mH, L2=N^2*L1, k=1
+* Should give Vout/Vin = N = sqrt(L2/L1)
+Vin in gnd AC 1
+L1 in gnd 1m
+L2 out gnd 4m
+K1 L1 L2 1.0
+Rload out gnd 1k
+.tf V(out) Vin
+.end

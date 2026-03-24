@@ -1,0 +1,12 @@
+* Multiple transfer functions in one netlist
+* Differential pair: request both single-ended and differential outputs
+Vin inp gnd AC 1
+M1 d1 inp tail gnd NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+M2 d2 gnd tail gnd NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+Rd1 d1 gnd 2.5k
+Rd2 d2 gnd 2.5k
+Rtail tail gnd 500k
+.tf V(d1,d2) Vin
+.tf V(d1) Vin
+.tf V(d2) Vin
+.end

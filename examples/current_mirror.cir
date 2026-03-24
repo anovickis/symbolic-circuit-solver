@@ -1,0 +1,9 @@
+* NMOS Current Mirror — output impedance analysis
+* M1 is diode-connected (gate=drain), M2 mirrors the current
+* Iout/Iin ≈ 1, Zout ≈ rds_M2
+Iin vdd drain1 AC 1
+M1 drain1 drain1 gnd gnd NMOS
+M2 drain2 drain1 gnd gnd NMOS
+Rload vdd drain2
+.tf V(drain2) Iin
+.end

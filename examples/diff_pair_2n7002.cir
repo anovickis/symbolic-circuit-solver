@@ -1,0 +1,16 @@
+* 2N7002 Differential Pair — fully numerical
+* Bias point: Id ≈ 2mA per side, Vdd = 5V
+* 2N7002 small-signal params at Id=2mA:
+*   gm ≈ 20 mA/V, rds ≈ 100k
+*   Cgs ≈ 25pF, Cgd ≈ 8pF (Crss)
+* Tail: current mirror modeled as Rtail = 500k
+* Load: Rd = 2.5k each
+* Note: Vdd = AC ground, so loads connect drain to gnd
+Vin inp gnd AC 1
+M1 d1 inp tail gnd NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+M2 d2 gnd tail gnd NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+Rd1 d1 gnd 2.5k
+Rd2 d2 gnd 2.5k
+Rtail tail gnd 500k
+.tf V(d1,d2) Vin
+.end

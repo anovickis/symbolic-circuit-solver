@@ -1,0 +1,11 @@
+* Cascode NMOS Amplifier — high output impedance, wide bandwidth
+* M1: common-source, M2: common-gate stacked on top
+* Av ≈ -gm1 * (rds1 * rds2 * gm2) ≈ -gm1 * rds1 * gm2 * rds2
+Vin in gnd AC 1
+Rs in gate 1k
+M1 mid gate gnd gnd NMOS
+M2 drain vbias mid gnd NMOS gm=5m rds=50k
+Rload vdd drain
+Vbias vbias gnd DC 2
+.tf V(drain) Vin
+.end

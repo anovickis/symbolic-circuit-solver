@@ -1,0 +1,9 @@
+* RLC Series Bandpass Filter
+* H(s) = sRC / (s^2 LC + sRC + 1) — bandpass response
+* With numerical values: f0 = 1/(2*pi*sqrt(LC)) ≈ 159 kHz, Q = sqrt(L/C)/R
+Vin in gnd AC 1
+R1 in a
+L1 a out
+C1 out gnd
+.tf V(out) Vin
+.end

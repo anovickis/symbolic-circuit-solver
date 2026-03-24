@@ -1,0 +1,7 @@
+* Standard model library for common components
+* Include with: .include models.lib
+
+.model 2N7002 NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+.model BSS138 NMOS gm=10m rds=200k Cgs=15p Cgd=5p
+.model 2N3904 NPN gm=40m rpi=2.5k ro=100k Cpi=10p Cmu=4p
+.model 2N3906 PNP gm=40m rpi=2.5k ro=100k Cpi=10p Cmu=4p

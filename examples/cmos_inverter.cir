@@ -1,0 +1,9 @@
+* CMOS Inverter (small-signal model)
+* Complementary NMOS + PMOS with load capacitance
+* Shows gain = -(gm_n + gm_p) * (rds_n || rds_p)
+Vin in gnd AC 1
+M1 out in gnd gnd NMOS
+M2 out in vdd vdd PMOS
+Cload out gnd
+.tf V(out) Vin
+.end

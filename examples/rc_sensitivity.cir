@@ -1,0 +1,8 @@
+* RC Low-Pass sensitivity analysis
+* ∂H/∂R and ∂H/∂C — fully symbolic
+Vin in gnd AC 1
+R1 in out
+C1 out gnd
+.tf V(out) Vin
+.sens V(out) Vin
+.end

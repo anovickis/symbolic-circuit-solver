@@ -1,0 +1,9 @@
+* BJT Common-Emitter Amplifier (symbolic small-signal)
+* Av = -gm * (ro || Rc), with input coupling via Rs
+* Uses hybrid-pi model: gm, rpi, ro, Cpi, Cmu
+Vin in gnd AC 1
+Rs in base 1k
+Q1 col base gnd NPN
+Rc vdd col 5k
+.tf V(col) Vin
+.end

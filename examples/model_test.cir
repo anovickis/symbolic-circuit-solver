@@ -1,0 +1,7 @@
+* .model test: 2N7002 model definition
+.model 2N7002 NMOS gm=20m rds=100k Cgs=25p Cgd=8p
+Vin in gnd AC 1
+M1 drain in gnd gnd 2N7002
+Rload drain gnd 2.5k
+.tf V(drain) Vin
+.end

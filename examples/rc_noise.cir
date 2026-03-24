@@ -1,0 +1,7 @@
+* RC Low-Pass noise analysis (numerical values)
+Vin in gnd AC 1
+R1 in out 10k
+C1 out gnd 10n
+.tf V(out) Vin
+.noise V(out) Vin
+.end

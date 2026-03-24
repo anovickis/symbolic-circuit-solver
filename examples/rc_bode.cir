@@ -1,0 +1,8 @@
+* RC Low-Pass with Bode plot
+* f_3dB = 1/(2*pi*R*C) = 1/(2*pi*10k*10n) ≈ 1.59 kHz
+Vin in gnd AC 1
+R1 in out 10k
+C1 out gnd 10n
+.tf V(out) Vin
+.ac dec 100 1 10M
+.end

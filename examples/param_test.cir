@@ -1,0 +1,8 @@
+* RC Low-Pass with .param numerical substitution
+* First solve symbolically, then substitute values
+Vin in gnd AC 1
+R1 in out
+C1 out gnd
+.tf V(out) Vin
+.param R1=10k C1=10n
+.end

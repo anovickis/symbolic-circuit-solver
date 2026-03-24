@@ -1,0 +1,11 @@
+* Sallen-Key 2nd-order unity-gain low-pass filter
+* Classic topology: 2 resistors, 2 caps, unity-gain buffer (ideal op-amp)
+* H(s) = 1 / (1 + s(R1C1 + R2C1) + s^2 R1R2C1C2)
+Vin in gnd AC 1
+R1 in a
+R2 a inp
+C1 a out
+C2 inp gnd
+X1 inp out out IDEAL_OPAMP
+.tf V(out) Vin
+.end

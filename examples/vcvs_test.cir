@@ -1,0 +1,9 @@
+* VCVS (Voltage-Controlled Voltage Source) test
+* Non-inverting amplifier using explicit VCVS
+* E1: Vout = A * V(inp, inn)
+Vin inp gnd AC 1
+Rin inp inn 10k
+Rf out inn 100k
+E1 out gnd inp inn 1000
+.tf V(out) Vin
+.end

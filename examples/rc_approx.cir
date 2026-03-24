@@ -1,0 +1,9 @@
+* Common-source amp — approximate simplification
+* Should simplify by dropping small parasitic terms
+Vin in gnd AC 1
+Rs in gate
+M1 drain gate gnd gnd NMOS
+Rload vdd drain
+.tf V(drain) Vin
+.approx V(drain) Vin
+.end

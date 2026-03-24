@@ -1,0 +1,9 @@
+* Common-Source NMOS Amplifier (small-signal)
+* Av = -gm * (rds || Rload), bandwidth limited by Miller effect on Cgd
+* All MOSFET params symbolic — shows dependency on gm, Cgd, etc.
+Vin in gnd AC 1
+Rs in gate
+M1 drain gate gnd gnd NMOS
+Rload vdd drain
+.tf V(drain) Vin
+.end

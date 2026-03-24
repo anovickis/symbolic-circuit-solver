@@ -1,0 +1,9 @@
+* PLL Type-II Loop Filter (charge-pump PLL)
+* Classic R-C-C topology: Icp → R1-C1 series, shunt C2
+* Z(s) = (1 + sR1C1) / (sC1 + sC2 + s^2 R1 C1 C2)
+Icp in gnd AC 1
+R1 in a
+C1 a gnd
+C2 in gnd
+.imp in gnd
+.end

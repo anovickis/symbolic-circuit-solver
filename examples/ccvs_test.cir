@@ -1,0 +1,9 @@
+* CCVS (Current-Controlled Voltage Source) test
+* H1: Vout = r * I(Vsense), transresistance amplifier
+Vin in gnd AC 1
+Rsrc in sense 1k
+Vsense sense gnd DC 0
+H1 out gnd Vsense 5k
+Rload out gnd 10k
+.tf V(out) Vin
+.end

@@ -1,0 +1,10 @@
+* CCCS (Current-Controlled Current Source) test
+* F1: Iout = beta * I(Vsense)
+* Current mirror with beta=100
+Vin in gnd AC 1
+Rsrc in sense 1k
+Vsense sense gnd DC 0
+F1 out gnd Vsense 100
+Rload out gnd 10k
+.tf V(out) Vin
+.end

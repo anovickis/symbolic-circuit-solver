@@ -1,0 +1,12 @@
+* Butterworth 2nd-order active low-pass filter (MFB topology)
+* Multiple-Feedback Bandpass: uses an op-amp with RC feedback
+* Components chosen for Butterworth (maximally-flat) response
+Vin in gnd AC 1
+R1 in a 10k
+R2 a out 10k
+C1 a gnd 10n
+C2 a out 22n
+X1 gnd a out IDEAL_OPAMP
+.tf V(out) Vin
+.ac dec 200 10 10MEG
+.end

@@ -1,0 +1,8 @@
+* Test .include: use models from external library file
+.include models.lib
+Vin in gnd AC 1
+Rs in gate 1k
+M1 drain gate gnd gnd 2N7002
+Rload vdd drain 5k
+.tf V(drain) Vin
+.end

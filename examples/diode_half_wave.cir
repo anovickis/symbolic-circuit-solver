@@ -1,0 +1,9 @@
+* Half-Wave Rectifier with smoothing cap (small-signal)
+* Diode rd and Cj symbolic, R and C specified
+* Shows how rd affects ripple attenuation
+Vin in gnd AC 1
+D1 in out
+Rload out gnd 10k
+Csmooth out gnd 100u
+.tf V(out) Vin
+.end

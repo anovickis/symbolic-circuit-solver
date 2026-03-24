@@ -1,0 +1,9 @@
+* Common-Source NMOS Amplifier — with typical numerical values
+* 2N7000-class NMOS, biased at Id=5mA
+* Mix of numerical and symbolic: Rload and Rs are symbolic
+Vin in gnd AC 1
+Rs in gate
+M1 drain gate gnd gnd NMOS gm=10m rds=50k Cgs=20p Cgd=5p
+Rload vdd drain
+.tf V(drain) Vin
+.end

@@ -1,0 +1,8 @@
+* Thevenin equivalent test: voltage divider
+* Vth should be Vin * R2/(R1+R2), Zth should be R1||R2
+Vin in gnd AC 1
+R1 in out 10k
+R2 out gnd 10k
+.tf V(out) Vin
+.thevenin out gnd Vin
+.end

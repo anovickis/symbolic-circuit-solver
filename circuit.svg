@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 413" width="480" height="413" style="background:#1a1a2e;font-family:'Courier New',monospace;">
+<line x1="60" y1="230" x2="60" y2="266" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<circle cx="60" cy="284" r="18" fill="none" stroke="#e76f51" stroke-width="2"/>
+<line x1="60" y1="302" x2="60" y2="338" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<text x="60" y="279" fill="#e76f51" font-size="16" text-anchor="middle" dominant-baseline="middle">+</text>
+<text x="60" y="292" fill="#e76f51" font-size="16" text-anchor="middle" dominant-baseline="middle">&#x2212;</text>
+<text x="36" y="284" fill="#e9c46a" font-size="11" text-anchor="end" dominant-baseline="middle">Vin</text>
+<line x1="60" y1="230" x2="60" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="230" x2="100" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<path d="M100,230 L107,238 L120,222 L133,238 L147,222 L160,238 L173,222 L180,230" fill="none" stroke="#2a9d8f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="180" y1="230" x2="220" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<text x="140" y="214" fill="#e9c46a" font-size="11" text-anchor="middle" dominant-baseline="middle">Rs</text>
+<line x1="220" y1="230" x2="220" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="262" x2="380" y2="298" stroke="#a855f7" stroke-width="2.5"/>
+<line x1="362" y1="266" x2="362" y2="294" stroke="#a855f7" stroke-width="2"/>
+<line x1="352" y1="280" x2="362" y2="280" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="262" x2="380" y2="250" stroke="#2a9d8f" stroke-width="2"/>
+<line x1="380" y1="298" x2="380" y2="310" stroke="#2a9d8f" stroke-width="2"/>
+<polygon points="380,292 375,298 385,298" fill="#a855f7"/>
+<text x="396" y="280" fill="#e9c46a" font-size="11" text-anchor="start" dominant-baseline="middle">M1</text>
+<text x="396" y="294" fill="#a855f7" font-size="9" text-anchor="start" dominant-baseline="middle">NMOS</text>
+<line x1="380" y1="250" x2="380" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="310" x2="380" y2="320" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="352" y1="280" x2="220" y2="280" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="280" x2="220" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="80" x2="380" y2="117" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<path d="M380,118 L388,124 L372,136 L388,149 L372,161 L388,174 L372,186 L380,192" fill="none" stroke="#2a9d8f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="380" y1="192" x2="380" y2="230" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+<text x="398" y="155" fill="#e9c46a" font-size="11" text-anchor="start" dominant-baseline="middle">Rload</text>
+<line x1="48" y1="338" x2="72" y2="338" stroke="#666666" stroke-width="2"/>
+<line x1="52" y1="343" x2="68" y2="343" stroke="#666666" stroke-width="2"/>
+<line x1="56" y1="348" x2="64" y2="348" stroke="#666666" stroke-width="2"/>
+<line x1="368" y1="320" x2="392" y2="320" stroke="#666666" stroke-width="2"/>
+<line x1="372" y1="325" x2="388" y2="325" stroke="#666666" stroke-width="2"/>
+<line x1="376" y1="330" x2="384" y2="330" stroke="#666666" stroke-width="2"/>
+<circle cx="60" cy="230" r="3.5" fill="#ffffff"/>
+<text x="60" y="218" fill="#888888" font-size="10" text-anchor="middle" dominant-baseline="middle">in</text>
+<text x="220" y="218" fill="#888888" font-size="10" text-anchor="middle" dominant-baseline="middle">gate</text>
+<circle cx="380" cy="230" r="3.5" fill="#ffffff"/>
+<text x="380" y="218" fill="#888888" font-size="10" text-anchor="middle" dominant-baseline="middle">drain</text>
+<line x1="366" y1="80" x2="394" y2="80" stroke="#e76f51" stroke-width="2.5"/>
+<text x="380" y="70" fill="#e76f51" font-size="10" text-anchor="middle" dominant-baseline="middle">VDD</text>
+</svg>

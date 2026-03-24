@@ -1,0 +1,8 @@
+* RC Low-Pass Filter
+* Classic first-order filter: H(s) = 1/(1+sRC)
+* All parameters symbolic — shows general form
+Vin in gnd AC 1
+R1 in out
+C1 out gnd
+.tf V(out) Vin
+.end

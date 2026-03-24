@@ -1,0 +1,8 @@
+* Inverting Op-Amp Amplifier
+* Gain = -Rf/Rin (ideal), or -A*Rf/(A*Rin + Rf + Rin) (finite gain)
+Vin in gnd AC 1
+Rin in inn
+Rf out inn
+X1 gnd inn out OPAMP
+.tf V(out) Vin
+.end

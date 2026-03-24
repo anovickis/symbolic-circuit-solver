@@ -1,0 +1,7 @@
+* Pole-zero map test: RC low-pass with numerical values
+Vin in gnd AC 1
+R1 in out 10k
+C1 out gnd 10n
+.tf V(out) Vin
+.pzmap V(out) Vin
+.end

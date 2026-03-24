@@ -1,0 +1,12 @@
+* MOSFET Differential Pair (full small-signal)
+* M1 driven by Vin, M2 gate at AC ground
+* Differential output: V(d1) - V(d2)
+* Rtail models finite tail current source impedance
+Vin inp gnd AC 1
+M1 d1 inp tail gnd NMOS
+M2 d2 gnd tail gnd NMOS
+Rd1 vdd d1
+Rd2 vdd d2
+Rtail tail gnd
+.tf V(d1,d2) Vin
+.end

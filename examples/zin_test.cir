@@ -1,0 +1,8 @@
+* Input impedance test: RC low-pass
+* Zin = R + 1/(sC) at the input terminals
+Vin in gnd AC 1
+R1 in out
+C1 out gnd
+.tf V(out) Vin
+.zin Vin
+.end

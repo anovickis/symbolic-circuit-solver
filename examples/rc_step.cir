@@ -1,0 +1,7 @@
+* RC Low-Pass step response (numerical)
+Vin in gnd AC 1
+R1 in out 10k
+C1 out gnd 10n
+.tf V(out) Vin
+.step V(out) Vin
+.end

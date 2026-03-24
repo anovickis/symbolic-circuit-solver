@@ -1,0 +1,10 @@
+* Subcircuit test: voltage divider as subcircuit
+* Expected: V(out) = Vin * R2/(R1+R2) = 1 * 10k/(10k+10k) = 0.5
+.subckt VDIV inp out gnd_pin
+R1 inp out 10k
+R2 out gnd_pin 10k
+.ends VDIV
+Vin in gnd AC 1
+X1 in out gnd VDIV
+.tf V(out) Vin
+.end

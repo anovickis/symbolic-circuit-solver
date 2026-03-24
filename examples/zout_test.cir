@@ -1,0 +1,8 @@
+* Output impedance test: RC low-pass
+* Zout should be R1 || (1/sC1) = R1/(1+sR1C1)
+Vin in gnd AC 1
+R1 in out 10k
+C1 out gnd 10n
+.tf V(out) Vin
+.zout out gnd Vin
+.end
